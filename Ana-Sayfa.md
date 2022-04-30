@@ -2,12 +2,13 @@ scratch-ile-matematik wikisine hoş geldiniz!
 
 # scratchblocks.github.io
 
-https://scratchblocks.github.io/
+- https://scratchblocks.github.io/
+- https://github.com/scratchblocks/scratchblocks
 
 # Block Plugin Syntax
 
-https://en.scratch-wiki.info/wiki/Block_Plugin/Syntax
-
+- https://en.scratch-wiki.info/wiki/Block_Plugin
+- https://en.scratch-wiki.info/wiki/Block_Plugin/Syntax
 
 # Scratch Blocks Eklentisi
 
